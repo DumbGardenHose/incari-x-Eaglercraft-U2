@@ -1,0 +1,1442 @@
+{
+  "format": 1,
+  "key": "3eb20735add441f4c3bb4de344c91cab6708afa48d10dffae5107977b3984a35",
+  "inputs": {
+    "metadata": {
+      "arguments": [
+        "--classpath-file",
+        "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/wasm-toolchain/generated/server-full-program.classpath"
+      ],
+      "cwd": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main",
+      "environment": {
+        "DYLD_INSERT_LIBRARIES": null,
+        "DYLD_LIBRARY_PATH": null,
+        "JAVA_HOME": {
+          "sha256": "bfa1097ecabcac4165f2a930161f76f7847af37fe306ef09e16ac8750e1e0b72"
+        },
+        "JAVA_TOOL_OPTIONS": null,
+        "JDK_JAVAC_OPTIONS": null,
+        "JDK_JAVA_OPTIONS": null,
+        "LANG": {
+          "sha256": "99fed2d548c2eb1022f4067f97fe838a2c3ea60ee0e0f53086788505c3ababad"
+        },
+        "LC_ALL": null,
+        "LC_CTYPE": null,
+        "LD_LIBRARY_PATH": null,
+        "LD_PRELOAD": null,
+        "NODE_OPTIONS": null,
+        "TZ": null,
+        "_JAVA_OPTIONS": null
+      },
+      "operation": "server-slice-preparation",
+      "toolCommands": [
+        {
+          "command": "/usr/local/share/nvm/versions/node/v24.22.2/bin/node",
+          "executable": "/usr/local/share/nvm/versions/node/v24.22.2/bin/node",
+          "resolved": "/usr/local/share/nvm/versions/node/v24.22.2/bin/node"
+        },
+        {
+          "command": "jar",
+          "executable": "/home/codespace/java/current/bin/jar",
+          "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jar"
+        },
+        {
+          "command": "jdeps",
+          "executable": "/home/codespace/java/current/bin/jdeps",
+          "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jdeps"
+        }
+      ]
+    },
+    "groups": {
+      "fullProgramClasspath": [
+        {
+          "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/wasm-toolchain/teavm-eagler-patch/uri-classlib-override.jar",
+          "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/wasm-toolchain/teavm-eagler-patch/uri-classlib-override.jar",
+          "kind": "file",
+          "bytes": "10473",
+          "sha256": "46e9533a4595f51941c45da254f2a8ff944c9d3b0831ec946f9d63da693d7832"
+        },
+        {
+          "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/wasm-toolchain/teavm-eagler-patch/fiber-override.jar",
+          "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/wasm-toolchain/teavm-eagler-patch/fiber-override.jar",
+          "kind": "file",
+          "bytes": "8603",
+          "sha256": "0ed36fcde70d9c8bdbed60882ef0058088033447e548742d37712154748171ef"
+        },
+        {
+          "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/wasm-toolchain/teavm-eagler-patch/classlib-override.jar",
+          "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/wasm-toolchain/teavm-eagler-patch/classlib-override.jar",
+          "kind": "file",
+          "bytes": "38716",
+          "sha256": "a39f6e982ad7839acf1dbe7679eb918b12ec0f3d3b6ad009f1c0d1503b9b48d2"
+        },
+        {
+          "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/platform-teavm/build/libs/platform-teavm.jar",
+          "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/platform-teavm/build/libs/platform-teavm.jar",
+          "kind": "file",
+          "bytes": "697055",
+          "sha256": "7aea7b6de8f14ff9eda963c581221967f35d3dc7a0b6ab09b76faac2ffa70328"
+        },
+        {
+          "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/game/build/libs/game.jar",
+          "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/game/build/libs/game.jar",
+          "kind": "file",
+          "bytes": "36629243",
+          "sha256": "cdd1a5514bbda289d3b35d1ee892977f45fe0d4f42ce5d251bd179781ce3d494"
+        },
+        {
+          "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/platform/build/libs/platform.jar",
+          "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/platform/build/libs/platform.jar",
+          "kind": "file",
+          "bytes": "243996",
+          "sha256": "ba9b6108210fd5f31c3a3ae0e21f6aaafb1ab7af9eb781db8ac7745ca1c8f7a2"
+        },
+        {
+          "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/teavm-compat/build/libs/teavm-compat.jar",
+          "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/teavm-compat/build/libs/teavm-compat.jar",
+          "kind": "file",
+          "bytes": "380781",
+          "sha256": "25c57ed07931e1c6a61d20a1af9b873661bb8e3a33b7758886c57536e41a630a"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-classlib/0.13.1/a1dfb33d28bee31e22841546ae776e7f731dfbc7/teavm-classlib-0.13.1.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-classlib/0.13.1/a1dfb33d28bee31e22841546ae776e7f731dfbc7/teavm-classlib-0.13.1.jar",
+          "kind": "file",
+          "bytes": "17768641",
+          "sha256": "a250f7baf877767af72634cd3f19d30f2a6b8a3fb16bd3931b99fde1b17cd12d"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-platform/0.13.1/9396b0ee53251bb2e6698767515a636bd1e867c5/teavm-platform-0.13.1.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-platform/0.13.1/9396b0ee53251bb2e6698767515a636bd1e867c5/teavm-platform-0.13.1.jar",
+          "kind": "file",
+          "bytes": "131492",
+          "sha256": "ca725f27d0be52d1ddc95e11b63bad8cfe0f66dac9977a46d4089c6282ee1f8e"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-jso-impl/0.13.1/e790b4598465b0008078ff2790cceafe280e4654/teavm-jso-impl-0.13.1.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-jso-impl/0.13.1/e790b4598465b0008078ff2790cceafe280e4654/teavm-jso-impl-0.13.1.jar",
+          "kind": "file",
+          "bytes": "198975",
+          "sha256": "335778b447c10a8029d59a413c37b3b499f1c34ef9e25b08d11f2414a511df0a"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-jso-apis/0.13.1/4ba2e03d62d0029b669876b4f5aafe4e184998fe/teavm-jso-apis-0.13.1.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-jso-apis/0.13.1/4ba2e03d62d0029b669876b4f5aafe4e184998fe/teavm-jso-apis-0.13.1.jar",
+          "kind": "file",
+          "bytes": "177707",
+          "sha256": "7a7c211dd03dfbca4445ea5e01b70091226d9e52ce7425d675294ef47a76586b"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-jso/0.13.1/302ac974df830ff778d80d89293ba675174eb6f5/teavm-jso-0.13.1.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-jso/0.13.1/302ac974df830ff778d80d89293ba675174eb6f5/teavm-jso-0.13.1.jar",
+          "kind": "file",
+          "bytes": "8391",
+          "sha256": "421b848c79d161c34e9f178d3d37b35e8efaadada487056c3fd3d4d3de1c172c"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-core/0.13.1/6e57a36241f4eab12e892a5b3496d01d7cb751d4/teavm-core-0.13.1.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-core/0.13.1/6e57a36241f4eab12e892a5b3496d01d7cb751d4/teavm-core-0.13.1.jar",
+          "kind": "file",
+          "bytes": "2950160",
+          "sha256": "b9fe1b008512c8f11ff3efbd9cf2f0565b4bfa76943a9f23910befc0812f7ebf"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-interop/0.13.1/73e85dd04c2b27bae0301add1729d50434fc5ea/teavm-interop-0.13.1.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-interop/0.13.1/73e85dd04c2b27bae0301add1729d50434fc5ea/teavm-interop-0.13.1.jar",
+          "kind": "file",
+          "bytes": "13753",
+          "sha256": "f00f983b986d367799570ab482fee89502915213fe347d361e5bcf1e23a8fa04"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/at.yawk.lz4/lz4-java/1.10.1/f541d7f910fe3d76f38f799c507c48cc81b12ecb/lz4-java-1.10.1.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/at.yawk.lz4/lz4-java/1.10.1/f541d7f910fe3d76f38f799c507c48cc81b12ecb/lz4-java-1.10.1.jar",
+          "kind": "file",
+          "bytes": "910232",
+          "sha256": "a58a84c4271e50df4c96ed916ccb7e48a869f8ed9cdcda1ad5d3d4c33b0214a3"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.mojang/authlib/9.0.75/d61056a234d5e4b272e09d59b0713f80d6c0b6af/authlib-9.0.75.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.mojang/authlib/9.0.75/d61056a234d5e4b272e09d59b0713f80d6c0b6af/authlib-9.0.75.jar",
+          "kind": "file",
+          "bytes": "145285",
+          "sha256": "1f77e70240548b9cd233da0e12938bbbe5597ac9e94f6c6b07577faf1461a951"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.mojang/datafixerupper/10.0.21/b6b2ae770c02e0c1eb90f9985b151e9085a38d0b/datafixerupper-10.0.21.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.mojang/datafixerupper/10.0.21/b6b2ae770c02e0c1eb90f9985b151e9085a38d0b/datafixerupper-10.0.21.jar",
+          "kind": "file",
+          "bytes": "753612",
+          "sha256": "3547cb1da8993fb7ebd42494d0e78997d2cfbe90c421f5efd022863e6909941e"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.14.0/efc0e34ede4e3204eaefb84a00e55e8c86634382/gson-2.14.0.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.14.0/efc0e34ede4e3204eaefb84a00e55e8c86634382/gson-2.14.0.jar",
+          "kind": "file",
+          "bytes": "313604",
+          "sha256": "2cbd119bf1961c28788310963dc80ba65f58cdeec1dd139c8bdb1240faa2c36f"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.mojang/patchy/2.2.10/da05971b07cbb379d002cf7eaec6a2048211fefc/patchy-2.2.10.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.mojang/patchy/2.2.10/da05971b07cbb379d002cf7eaec6a2048211fefc/patchy-2.2.10.jar",
+          "kind": "file",
+          "bytes": "4439",
+          "sha256": "16d70e7968b45caffc81576268eb000f473fb60bf257182d3447dea8ec919d5a"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.google.guava/guava/33.6.0-jre/c376b13067cc99a5774403530953f7b05a91e218/guava-33.6.0-jre.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.google.guava/guava/33.6.0-jre/c376b13067cc99a5774403530953f7b05a91e218/guava-33.6.0-jre.jar",
+          "kind": "file",
+          "bytes": "3064793",
+          "sha256": "dc573e1fca4fd5454f4a5fd3d7da2df03002876a4175bafc14a95980dd7713b3"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.google.guava/failureaccess/1.0.3/aeaffd00d57023a2c947393ed251f0354f0985fc/failureaccess-1.0.3.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.google.guava/failureaccess/1.0.3/aeaffd00d57023a2c947393ed251f0354f0985fc/failureaccess-1.0.3.jar",
+          "kind": "file",
+          "bytes": "10763",
+          "sha256": "cbfc3906b19b8f55dd7cfd6dfe0aa4532e834250d7f080bd8d211a3e246b59cb"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.mojang/blocklist/1.0.10/5c685c5ffa94c4cd39496c7184c1d122e515ecef/blocklist-1.0.10.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.mojang/blocklist/1.0.10/5c685c5ffa94c4cd39496c7184c1d122e515ecef/blocklist-1.0.10.jar",
+          "kind": "file",
+          "bytes": "964",
+          "sha256": "830bfd639c8db49236bbd8e45d3a2b8c96c56ff654a10118654958a6235d4c44"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.mojang/brigadier/1.3.10/d15b53a14cf20fdcaa98f731af5dda654452c010/brigadier-1.3.10.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.mojang/brigadier/1.3.10/d15b53a14cf20fdcaa98f731af5dda654452c010/brigadier-1.3.10.jar",
+          "kind": "file",
+          "bytes": "80082",
+          "sha256": "c8ee4136e474ac7723ca2b432ec8d1a2bc88ef7d1ec57c314ba9e33cdc83dd75"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-compress/1.28.0/e482f2c7a88dac3c497e96aa420b6a769f59c8d7/commons-compress-1.28.0.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-compress/1.28.0/e482f2c7a88dac3c497e96aa420b6a769f59c8d7/commons-compress-1.28.0.jar",
+          "kind": "file",
+          "bytes": "1117221",
+          "sha256": "e1522945218456f3649a39bc4afd70ce4bd466221519dba7d378f2141a4642ca"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/commons-codec/commons-codec/1.22.0/6b3eb4beb7058c2a638f5f17bcb388649fd339dd/commons-codec-1.22.0.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/commons-codec/commons-codec/1.22.0/6b3eb4beb7058c2a638f5f17bcb388649fd339dd/commons-codec-1.22.0.jar",
+          "kind": "file",
+          "bytes": "420480",
+          "sha256": "d164fe79f262c32d9b18a0b5b2d317d1c27653d5e98fd2b998c24bf901c72ce4"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/commons-io/commons-io/2.20.0/36f3474daec2849c149e877614e7f979b2082cd2/commons-io-2.20.0.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/commons-io/commons-io/2.20.0/36f3474daec2849c149e877614e7f979b2082cd2/commons-io-2.20.0.jar",
+          "kind": "file",
+          "bytes": "563971",
+          "sha256": "df90bba0fe3cb586b7f164e78fe8f8f4da3f2dd5c27fa645f888100ccc25dd72"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-http/4.2.15.Final/e611826aa054371bb9a17f27bdb05755a4cac5f0/netty-codec-http-4.2.15.Final.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-http/4.2.15.Final/e611826aa054371bb9a17f27bdb05755a4cac5f0/netty-codec-http-4.2.15.Final.jar",
+          "kind": "file",
+          "bytes": "674986",
+          "sha256": "76ae57e87af37b3c4107140f50b9244b1456163a6a225510838f7c5a4458ec22"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-compression/4.2.15.Final/89fc4a20b7ae6af974304b1695405e62c4f9b16d/netty-codec-compression-4.2.15.Final.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-compression/4.2.15.Final/89fc4a20b7ae6af974304b1695405e62c4f9b16d/netty-codec-compression-4.2.15.Final.jar",
+          "kind": "file",
+          "bytes": "183091",
+          "sha256": "4adaa5cdd4d2e9b50b23e4c3eff42e73de6eb40848718b3aa84cd5b454da6ce8"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/io.netty/netty-handler/4.2.15.Final/d5344afd1148e3b9927a74be019605ebb0937a93/netty-handler-4.2.15.Final.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/io.netty/netty-handler/4.2.15.Final/d5344afd1148e3b9927a74be019605ebb0937a93/netty-handler-4.2.15.Final.jar",
+          "kind": "file",
+          "bytes": "586442",
+          "sha256": "99b59e4bea72220d2aed52df8baf37d97431b06ade0b135226cdf73168975eab"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-base/4.2.15.Final/e97149fdd5fb04858efa90e314651c8d700dc68b/netty-codec-base-4.2.15.Final.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-base/4.2.15.Final/e97149fdd5fb04858efa90e314651c8d700dc68b/netty-codec-base-4.2.15.Final.jar",
+          "kind": "file",
+          "bytes": "152914",
+          "sha256": "2c6d39d7270628b8cfc3166fbd7a93d595958e59c461bc32ddb383c8c91bf811"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport/4.2.15.Final/a000c3a6196ee40207b73ac619dcb339409dd62f/netty-transport-4.2.15.Final.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport/4.2.15.Final/a000c3a6196ee40207b73ac619dcb339409dd62f/netty-transport-4.2.15.Final.jar",
+          "kind": "file",
+          "bytes": "549606",
+          "sha256": "9fb671e96651066cf1a28dad3f1382c7c99df5b8326d4a214d9a375b311f8dc1"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/io.netty/netty-buffer/4.2.15.Final/2beb620803bf871cda2dd5d46b8f831e8015dd34/netty-buffer-4.2.15.Final.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/io.netty/netty-buffer/4.2.15.Final/2beb620803bf871cda2dd5d46b8f831e8015dd34/netty-buffer-4.2.15.Final.jar",
+          "kind": "file",
+          "bytes": "371912",
+          "sha256": "1361fd9c9ba85b9831cf54a1b2e45ddc3ce34a768931726c099d3f5ef0efe4a3"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/io.netty/netty-resolver/4.2.15.Final/b961a16d379b508b473e064ba06842bba280f4e3/netty-resolver-4.2.15.Final.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/io.netty/netty-resolver/4.2.15.Final/b961a16d379b508b473e064ba06842bba280f4e3/netty-resolver-4.2.15.Final.jar",
+          "kind": "file",
+          "bytes": "32977",
+          "sha256": "24318497f2a3a645964fed418f48879ba11365cab8e1f8d66c47fa7da15ef19a"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/io.netty/netty-common/4.2.15.Final/7222492c1af9c2d4d78d521eea340a619e242fda/netty-common-4.2.15.Final.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/io.netty/netty-common/4.2.15.Final/7222492c1af9c2d4d78d521eea340a619e242fda/netty-common-4.2.15.Final.jar",
+          "kind": "file",
+          "bytes": "818260",
+          "sha256": "78206aa7f6d197caa926291408c01889b6b910ca0f74017d3fcbdaccf9562959"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/it.unimi.dsi/fastutil/8.5.18/a6cff377eecc19c2037bf31568a6d7106b50ba1f/fastutil-8.5.18.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/it.unimi.dsi/fastutil/8.5.18/a6cff377eecc19c2037bf31568a6d7106b50ba1f/fastutil-8.5.18.jar",
+          "kind": "file",
+          "bytes": "23965563",
+          "sha256": "9094ae67d01d0ad246f886f11ad557fc2e79c72cbf3feed83e1512a8ae90a74a"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-lang3/3.20.0/65897b3e5731220962e659e001904af3c3cbeba9/commons-lang3-3.20.0.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-lang3/3.20.0/65897b3e5731220962e659e001904af3c3cbeba9/commons-lang3-3.20.0.jar",
+          "kind": "file",
+          "bytes": "713862",
+          "sha256": "69e5c9fa35da7a51a5fd2099dfe56a2d8d32cf233e2f6d770e796146440263f4"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.jcraft/jorbis/0.0.17/8872d22b293e8f5d7d56ff92be966e6dc28ebdc6/jorbis-0.0.17.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.jcraft/jorbis/0.0.17/8872d22b293e8f5d7d56ff92be966e6dc28ebdc6/jorbis-0.0.17.jar",
+          "kind": "file",
+          "bytes": "99701",
+          "sha256": "e067f29a3701426b67ed973036949c6e58ca5bb53eef7240b2e71e286d252a9e"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.joml/joml/1.10.8/fc0a71dad90a2cf41d82a76156a0e700af8e4f8d/joml-1.10.8.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.joml/joml/1.10.8/fc0a71dad90a2cf41d82a76156a0e700af8e4f8d/joml-1.10.8.jar",
+          "kind": "file",
+          "bytes": "778846",
+          "sha256": "bf19510145178df82cd3bd37edd514c13f411531ec5545299fd3abcbc98fe7c2"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.jspecify/jspecify/1.0.0/7425a601c1c7ec76645a78d22b8c6a627edee507/jspecify-1.0.0.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.jspecify/jspecify/1.0.0/7425a601c1c7ec76645a78d22b8c6a627edee507/jspecify-1.0.0.jar",
+          "kind": "file",
+          "bytes": "3819",
+          "sha256": "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-metaprogramming-impl/0.13.1/4c2d959a7662dadcd5c544c228f98a839ea19c4c/teavm-metaprogramming-impl-0.13.1.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-metaprogramming-impl/0.13.1/4c2d959a7662dadcd5c544c228f98a839ea19c4c/teavm-metaprogramming-impl-0.13.1.jar",
+          "kind": "file",
+          "bytes": "112951",
+          "sha256": "56f5536c8287288d823af3ab80874eab2968cda6acbbe3f33c5212c88a4eb890"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.jcraft/jzlib/1.1.3/c01428efa717624f7aabf4df319939dda9646b2d/jzlib-1.1.3.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.jcraft/jzlib/1.1.3/c01428efa717624f7aabf4df319939dda9646b2d/jzlib-1.1.3.jar",
+          "kind": "file",
+          "bytes": "71976",
+          "sha256": "89b1360f407381bf61fde411019d8cbd009ebb10cff715f3669017a031027560"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/joda-time/joda-time/2.12.2/78e18a7b4180e911dafba0a412adfa82c1e3d14b/joda-time-2.12.2.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/joda-time/joda-time/2.12.2/78e18a7b4180e911dafba0a412adfa82c1e3d14b/joda-time-2.12.2.jar",
+          "kind": "file",
+          "bytes": "636782",
+          "sha256": "8d4d807adc8e92a83913d9ccd61e634b4907c78d88f3016d06b3b3d2b4795a02"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.google.errorprone/error_prone_annotations/2.48.0/bbe30942a31d1778c74cb272321267eca82dc708/error_prone_annotations-2.48.0.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.google.errorprone/error_prone_annotations/2.48.0/bbe30942a31d1778c74cb272321267eca82dc708/error_prone_annotations-2.48.0.jar",
+          "kind": "file",
+          "bytes": "20255",
+          "sha256": "b49c5c958316ed67a09c699dda9aa749caf434d51d863dea599ef36a49b9c855"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.google.guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/b421526c5f297295adef1c886e5246c39d4ac629/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.google.guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/b421526c5f297295adef1c886e5246c39d4ac629/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
+          "kind": "file",
+          "bytes": "2199",
+          "sha256": "b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.google.j2objc/j2objc-annotations/3.1/a892ca9507839bbdb900d64310ac98256cab992f/j2objc-annotations-3.1.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.google.j2objc/j2objc-annotations/3.1/a892ca9507839bbdb900d64310ac98256cab992f/j2objc-annotations-3.1.jar",
+          "kind": "file",
+          "bytes": "16762",
+          "sha256": "84d3a150518485f8140ea99b8a985656749629f6433c92b80c75b36aba3b099b"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.google.code.findbugs/jsr305/3.0.2/25ea2e8b0c338a877313bd4672d3fe056ea78f0d/jsr305-3.0.2.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/com.google.code.findbugs/jsr305/3.0.2/25ea2e8b0c338a877313bd4672d3fe056ea78f0d/jsr305-3.0.2.jar",
+          "kind": "file",
+          "bytes": "19936",
+          "sha256": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-metaprogramming-api/0.13.1/28677e191c11ede110ad1748a052cd18a25b5d/teavm-metaprogramming-api-0.13.1.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-metaprogramming-api/0.13.1/28677e191c11ede110ad1748a052cd18a25b5d/teavm-metaprogramming-api-0.13.1.jar",
+          "kind": "file",
+          "bytes": "9696",
+          "sha256": "c74a51421913054f434a568f4b13cccc6f832cc5af616837332d7caf4a9eed5b"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-relocated-libs-asm-commons/0.13.1/20f0ca058ba290048d2a17e9f5014a2ec90539b0/teavm-relocated-libs-asm-commons-0.13.1.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-relocated-libs-asm-commons/0.13.1/20f0ca058ba290048d2a17e9f5014a2ec90539b0/teavm-relocated-libs-asm-commons-0.13.1.jar",
+          "kind": "file",
+          "bytes": "73343",
+          "sha256": "d49685681db5039075f2fde01568f2bb6df14a99ef88d39b29df8e701e12e140"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-relocated-libs-asm-util/0.13.1/e0cc59407083aa266185f9c5c4f59d5a04c1d6b7/teavm-relocated-libs-asm-util-0.13.1.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-relocated-libs-asm-util/0.13.1/e0cc59407083aa266185f9c5c4f59d5a04c1d6b7/teavm-relocated-libs-asm-util-0.13.1.jar",
+          "kind": "file",
+          "bytes": "94715",
+          "sha256": "a41247ca7f023959712be0e713d3f2f5687b4dfeda6b112b2d976494d52cdc57"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-relocated-libs-hppc/0.13.1/d7b3043e84b9202a5f252df6322271a30de3a5a3/teavm-relocated-libs-hppc-0.13.1.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-relocated-libs-hppc/0.13.1/d7b3043e84b9202a5f252df6322271a30de3a5a3/teavm-relocated-libs-hppc-0.13.1.jar",
+          "kind": "file",
+          "bytes": "1509391",
+          "sha256": "7b82fedf747e0bf5d7a50acece86a8a684901e469165a3c5621c653128df4cd6"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-relocated-libs-rhino/0.13.1/c6b7703825bcae8794359e8f1cbe342816116762/teavm-relocated-libs-rhino-0.13.1.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-relocated-libs-rhino/0.13.1/c6b7703825bcae8794359e8f1cbe342816116762/teavm-relocated-libs-rhino-0.13.1.jar",
+          "kind": "file",
+          "bytes": "1426826",
+          "sha256": "49cedc9bfcdd44d30b8bc8d1d46d78fb7f8f2044b8c85c9c3f1ece33e94ee7e9"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-relocated-libs-commons-io/0.13.1/8aec42811000fabc73b2d097483a40b59248e299/teavm-relocated-libs-commons-io-0.13.1.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-relocated-libs-commons-io/0.13.1/8aec42811000fabc73b2d097483a40b59248e299/teavm-relocated-libs-commons-io-0.13.1.jar",
+          "kind": "file",
+          "bytes": "563696",
+          "sha256": "5e1a666948a40dada1d3fbce41503bad6ce86035662bf131c8df227b30859a79"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-relocated-libs-asm-analysis/0.13.1/65ac69292aa28307f73a61c149da3f877ba5426b/teavm-relocated-libs-asm-analysis-0.13.1.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-relocated-libs-asm-analysis/0.13.1/65ac69292aa28307f73a61c149da3f877ba5426b/teavm-relocated-libs-asm-analysis-0.13.1.jar",
+          "kind": "file",
+          "bytes": "34800",
+          "sha256": "6bb5ef62ab00d557061d9b04dc4571f711fbe11d339783e55029b37b75d5159c"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-relocated-libs-asm-tree/0.13.1/d709372e6eb5f80877b7f505f1f02a916af6b1cb/teavm-relocated-libs-asm-tree-0.13.1.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-relocated-libs-asm-tree/0.13.1/d709372e6eb5f80877b7f505f1f02a916af6b1cb/teavm-relocated-libs-asm-tree-0.13.1.jar",
+          "kind": "file",
+          "bytes": "51412",
+          "sha256": "6b475fd62b8ddedfa0808c0c412c311f000a80a13123b6ba07f5da531164fd5b"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-relocated-libs-asm/0.13.1/f746b39e4d2db6e5dac979cba0b630fc358770a1/teavm-relocated-libs-asm-0.13.1.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/org.teavm/teavm-relocated-libs-asm/0.13.1/f746b39e4d2db6e5dac979cba0b630fc358770a1/teavm-relocated-libs-asm-0.13.1.jar",
+          "kind": "file",
+          "bytes": "126383",
+          "sha256": "400496e463dddd878fed2b9b25a66deca2126f71bb68e41f82244b4315006018"
+        },
+        {
+          "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/target_teavm_wasm_gc_server/build/classes/java/main",
+          "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/target_teavm_wasm_gc_server/build/classes/java/main",
+          "kind": "directory",
+          "entries": [
+            {
+              "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/target_teavm_wasm_gc_server/build/classes/java/main/net",
+              "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/target_teavm_wasm_gc_server/build/classes/java/main/net",
+              "kind": "directory",
+              "entries": [
+                {
+                  "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/target_teavm_wasm_gc_server/build/classes/java/main/net/lax1dude",
+                  "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/target_teavm_wasm_gc_server/build/classes/java/main/net/lax1dude",
+                  "kind": "directory",
+                  "entries": [
+                    {
+                      "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/target_teavm_wasm_gc_server/build/classes/java/main/net/lax1dude/eaglercraft",
+                      "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/target_teavm_wasm_gc_server/build/classes/java/main/net/lax1dude/eaglercraft",
+                      "kind": "directory",
+                      "entries": [
+                        {
+                          "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/target_teavm_wasm_gc_server/build/classes/java/main/net/lax1dude/eaglercraft/v1_8",
+                          "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/target_teavm_wasm_gc_server/build/classes/java/main/net/lax1dude/eaglercraft/v1_8",
+                          "kind": "directory",
+                          "entries": [
+                            {
+                              "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/target_teavm_wasm_gc_server/build/classes/java/main/net/lax1dude/eaglercraft/v1_8/internal",
+                              "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/target_teavm_wasm_gc_server/build/classes/java/main/net/lax1dude/eaglercraft/v1_8/internal",
+                              "kind": "directory",
+                              "entries": [
+                                {
+                                  "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/target_teavm_wasm_gc_server/build/classes/java/main/net/lax1dude/eaglercraft/v1_8/internal/wasm_gc_teavm_server",
+                                  "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/target_teavm_wasm_gc_server/build/classes/java/main/net/lax1dude/eaglercraft/v1_8/internal/wasm_gc_teavm_server",
+                                  "kind": "directory",
+                                  "entries": [
+                                    {
+                                      "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/target_teavm_wasm_gc_server/build/classes/java/main/net/lax1dude/eaglercraft/v1_8/internal/wasm_gc_teavm_server/ServerMainClass.class",
+                                      "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/target_teavm_wasm_gc_server/build/classes/java/main/net/lax1dude/eaglercraft/v1_8/internal/wasm_gc_teavm_server/ServerMainClass.class",
+                                      "kind": "file",
+                                      "bytes": "779",
+                                      "sha256": "3e69e7372a0627ceb6297c99dd45d584213732849cdbf09770370d0ec7b6509f"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "runtime": [
+        {
+          "path": "/usr/local/share/nvm/versions/node/v24.22.2/bin/node",
+          "resolved": "/usr/local/share/nvm/versions/node/v24.22.2/bin/node",
+          "kind": "file",
+          "bytes": "126881248",
+          "sha256": "904a6d3484241d466989f9df9ba3aab822b1496191bdb28230eb491a55c32a52"
+        },
+        {
+          "path": "/home/codespace/java/current/bin/jar",
+          "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jar",
+          "kind": "file",
+          "bytes": "12384",
+          "sha256": "97b4e2f26c47b663ffbf6787019309f2a1727b34d29b587cd1e3bdb1a3c76178"
+        },
+        {
+          "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/release",
+          "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/release",
+          "kind": "file",
+          "bytes": "1256",
+          "sha256": "822023d0c9caf7f3714cd1b159f1f77184a3edfb96a58feafd2c3a01b7c0ce35"
+        },
+        {
+          "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin",
+          "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin",
+          "kind": "directory",
+          "entries": [
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jar",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jar",
+              "kind": "file",
+              "bytes": "12384",
+              "sha256": "97b4e2f26c47b663ffbf6787019309f2a1727b34d29b587cd1e3bdb1a3c76178"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jarsigner",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jarsigner",
+              "kind": "file",
+              "bytes": "12392",
+              "sha256": "9c4dd3a61e44105b93a79a12a4536e783f4eaff09c8c105471d7be6e6f39c3c0"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/java",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/java",
+              "kind": "file",
+              "bytes": "12328",
+              "sha256": "a48ee5e89d4287849d08955a541fec9bb3725accd77ff572cba016d3e372f8b9"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/javac",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/javac",
+              "kind": "file",
+              "bytes": "12416",
+              "sha256": "f1b3df988fe21084ed7fced5bf3bfb21603f2c4a8ed7078f9685823cf075bc6a"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/javadoc",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/javadoc",
+              "kind": "file",
+              "bytes": "12424",
+              "sha256": "ba138631ed52d5b38422ce8a852b3a4c936e7592efc618e92e3a4972a8deb411"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/javap",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/javap",
+              "kind": "file",
+              "bytes": "12384",
+              "sha256": "60f58abee3768377075eac823e0155b906e724cafa1b1ee87364a7227a2a725d"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jcmd",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jcmd",
+              "kind": "file",
+              "bytes": "12384",
+              "sha256": "4d79b677cd1ef770ef6c0fa9b028076bf32a2a5b721acee8ab619fb8ecadd946"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jconsole",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jconsole",
+              "kind": "file",
+              "bytes": "12456",
+              "sha256": "230803594fe7b2902ea66e97a09a8adee5756d8ec6b85899b6733a4eea3b7b45"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jdb",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jdb",
+              "kind": "file",
+              "bytes": "12384",
+              "sha256": "096bb44f83b52dfcbbd8b9a28d77928d8552968af9844731d81706183d673200"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jdeprscan",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jdeprscan",
+              "kind": "file",
+              "bytes": "12392",
+              "sha256": "d8f5612c05ff8bae04b5781f72158fde3a7c1cb4d7b913dca4a1a84de6832a09"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jdeps",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jdeps",
+              "kind": "file",
+              "bytes": "12384",
+              "sha256": "896761dfaa774703d49e9276e8d4bb79dbc9f6a97b309bac77c864a7c59879ef"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jfr",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jfr",
+              "kind": "file",
+              "bytes": "12384",
+              "sha256": "7045ff6d6f478f34fcc164b2a25ce02624fbb1a71578ec893d57d3ae6fae5dbe"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jhsdb",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jhsdb",
+              "kind": "file",
+              "bytes": "12384",
+              "sha256": "38b5d71add6b0a0107398ad796ac943a0908a398194e5ba5964f7c514361dded"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jimage",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jimage",
+              "kind": "file",
+              "bytes": "12392",
+              "sha256": "14a637d3ab4036f56190f86b9efa66f0bff33569aae7b0780c43bb45ed052e5d"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jinfo",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jinfo",
+              "kind": "file",
+              "bytes": "12416",
+              "sha256": "79ad41e7a2f27508bf8cc086caa3ec26eff053319056d9d557dbaa0e957fa2ca"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jlink",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jlink",
+              "kind": "file",
+              "bytes": "12416",
+              "sha256": "03bace79c6c5731432b722cf5afd0dea9c3bb269b84885ae9fd4a5f51ed4920b"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jmap",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jmap",
+              "kind": "file",
+              "bytes": "12416",
+              "sha256": "dbdf436e22e2fb3b856294981371554de0b13eb6d2fb8f0da4f561c0696c894c"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jmod",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jmod",
+              "kind": "file",
+              "bytes": "12384",
+              "sha256": "2517631619cae756f781696824a8f5592b1ecd15ef6f1db87fc153540fbd114a"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jnativescan",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jnativescan",
+              "kind": "file",
+              "bytes": "12392",
+              "sha256": "111e2b57800b7bfa15117381832c59e6497f51bac7f8f80244cebb9f66168a6c"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jpackage",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jpackage",
+              "kind": "file",
+              "bytes": "12392",
+              "sha256": "9801bf8d39228c863f71331d90bb1641633bd6fe5deefc2cec924ae57ac53d86"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jps",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jps",
+              "kind": "file",
+              "bytes": "12384",
+              "sha256": "f3a0c0c4d7c85f1a940ff34c97db5be2083c12fca9926508269d9958918d2b02"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jrunscript",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jrunscript",
+              "kind": "file",
+              "bytes": "12424",
+              "sha256": "063c58614c6febeade91307ede24ff650db2adcc6d0fc6ca171f8ab2dc98ac7a"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jshell",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jshell",
+              "kind": "file",
+              "bytes": "12392",
+              "sha256": "d1aea8ce59f916c424cc250c65e0f0450353273067242f4e4d70e49d62f189eb"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jstack",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jstack",
+              "kind": "file",
+              "bytes": "12424",
+              "sha256": "5e88b4236d4d85ffd1c0962fdc6ff23a40092a4fa97a15cb402b2eae36c30c0f"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jstat",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jstat",
+              "kind": "file",
+              "bytes": "12384",
+              "sha256": "a0db0f771d1e2777deb214ac4acb1221d0fe7ef5e2c84d06964438d5a3d3da8d"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jstatd",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jstatd",
+              "kind": "file",
+              "bytes": "12392",
+              "sha256": "2fa4c11b4f960f3a5fbe29f995e207a4cfb566452af003fcbf9e5ee8dce4f005"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jwebserver",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jwebserver",
+              "kind": "file",
+              "bytes": "12392",
+              "sha256": "2a731daaed83f6b96b704a5c71f79004494b44511ddef3fc758c7f4b7197c147"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/keytool",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/keytool",
+              "kind": "file",
+              "bytes": "12392",
+              "sha256": "7fa3b363a99535ec5be29d731f01f640c00ebd79d366f14976c1ad9df09091e0"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/rmiregistry",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/rmiregistry",
+              "kind": "file",
+              "bytes": "12392",
+              "sha256": "c722e9841c52ecfd751e7dc321b4fa86f86a040e8785a463cbfc7e221bf784d2"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/serialver",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/serialver",
+              "kind": "file",
+              "bytes": "12392",
+              "sha256": "8b3eb501175068835f9707ca457d856d83d7f261811ebb94c82a29b335c344e8"
+            }
+          ]
+        },
+        {
+          "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib",
+          "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib",
+          "kind": "directory",
+          "entries": [
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/classlist",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/classlist",
+              "kind": "file",
+              "bytes": "84744",
+              "sha256": "a8450498392604748bdc9117201c65b62ba39d675df8c3260e5e15e21fa245c7"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/ct.sym",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/ct.sym",
+              "kind": "file",
+              "bytes": "10875418",
+              "sha256": "ac580de442ebab1e6062f58bce2abb775d58b12db1724d86e7204c52f717f9fe"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/jexec",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/jexec",
+              "kind": "file",
+              "bytes": "12488",
+              "sha256": "136c6aa0d4c9d88c1e692a4e4c6b77538e64c9c45a3bb3239680fd81b05b9ebe"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/jfr",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/jfr",
+              "kind": "directory",
+              "entries": [
+                {
+                  "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/jfr/default.jfc",
+                  "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/jfr/default.jfc",
+                  "kind": "file",
+                  "bytes": "40505",
+                  "sha256": "26f2d7bf2f8473b3849f9480629eee695edf59fd667da838890a22919237718a"
+                },
+                {
+                  "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/jfr/profile.jfc",
+                  "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/jfr/profile.jfc",
+                  "kind": "file",
+                  "bytes": "40387",
+                  "sha256": "3e2c847608b1e7d182337f56bbf75b6a026ba4e9634b398bd92aec865e9ea8a7"
+                }
+              ]
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/jrt-fs.jar",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/jrt-fs.jar",
+              "kind": "file",
+              "bytes": "109851",
+              "sha256": "69cf257512f8c21ec2078105efcda6ae7f2e5bea9e4bfc1aa0f1dc539d997556"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/jspawnhelper",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/jspawnhelper",
+              "kind": "file",
+              "bytes": "17576",
+              "sha256": "f6cdd0be79b38aa01edc8bba763194ac9c0d392de28562df795da94881c98f6f"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/jvm.cfg",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/jvm.cfg",
+              "kind": "file",
+              "bytes": "29",
+              "sha256": "aa9efb969444c1484e29adecab55a122458090616e766b2f1230ef05bc3867e0"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libattach.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libattach.so",
+              "kind": "file",
+              "bytes": "12808",
+              "sha256": "092b738b6758491ba1b9a6d6b0928dcd8b1c2f06998e4af8491356e7ce1e1ab5"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libawt.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libawt.so",
+              "kind": "file",
+              "bytes": "813496",
+              "sha256": "c818d9c25c75292b1a47959c8f3b9bcbee2497916fb50a909b1c627a71b50098"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libawt_headless.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libawt_headless.so",
+              "kind": "file",
+              "bytes": "31872",
+              "sha256": "7815a5e96c196beb14944a5a260620dd02a38784e5d3ba9aa31e5e71d90e140e"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libawt_xawt.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libawt_xawt.so",
+              "kind": "file",
+              "bytes": "567640",
+              "sha256": "26dadbd9538d2cf31943fad609ed84993c0f1657db56bd21f0a71fc3e9c0d8f1"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libdt_socket.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libdt_socket.so",
+              "kind": "file",
+              "bytes": "27568",
+              "sha256": "dcaace2630fcbbcea5c699fe322b013682e9641b080a2d8a60c2e823619f8b40"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libextnet.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libextnet.so",
+              "kind": "file",
+              "bytes": "12976",
+              "sha256": "aff56e5dccff587004522c36f86a2716eee739ea5ac68a4c2cf1ad18ff0bd12c"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libfontmanager.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libfontmanager.so",
+              "kind": "file",
+              "bytes": "1810896",
+              "sha256": "8332d5bf95807ecd222cf868002d4c989d753965642d1be01823b4553354b90a"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libinstrument.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libinstrument.so",
+              "kind": "file",
+              "bytes": "54600",
+              "sha256": "bb25ae93bf65e1c21a7a09e6dac09a9cabc69075c578b0d9a78b5cd673aeb579"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libj2gss.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libj2gss.so",
+              "kind": "file",
+              "bytes": "51184",
+              "sha256": "8efeb45e1ec119f112d61748eba9a696f84dda0dd8f168c7c371e56dc4ff856f"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libj2pcsc.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libj2pcsc.so",
+              "kind": "file",
+              "bytes": "17480",
+              "sha256": "8383662fec24dfce8687ff866437221ec01c7b251a5679a21a8e2d210998a6e8"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libj2pkcs11.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libj2pkcs11.so",
+              "kind": "file",
+              "bytes": "96744",
+              "sha256": "83ea4c82f3c83df9af4813b75b081c829d5796d1f1480e95b2ef27b532c98063"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libjaas.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libjaas.so",
+              "kind": "file",
+              "bytes": "7744",
+              "sha256": "597a253f9677cb0e90abd74a470a2aa0c63deafd40462c0751248057b8d0e06e"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libjava.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libjava.so",
+              "kind": "file",
+              "bytes": "172800",
+              "sha256": "a81066914b92e63e27b2b147b2bf7e6eb05c3c17398f22ed6b1d701285412b9a"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libjavajpeg.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libjavajpeg.so",
+              "kind": "file",
+              "bytes": "235816",
+              "sha256": "60a0722418a873c109ea2f6078727ff714ca51147cd134be4658950da961c344"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libjawt.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libjawt.so",
+              "kind": "file",
+              "bytes": "7736",
+              "sha256": "3a8ec1ba38fc7961acd34e072a41aaf4f666f841d0da676d59256ae53c18abff"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libjdwp.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libjdwp.so",
+              "kind": "file",
+              "bytes": "306520",
+              "sha256": "a4efe929912e406dda607fe3ce169c1ebc3ac13944e1b1df5eddd9b4ecd0ac14"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libjimage.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libjimage.so",
+              "kind": "file",
+              "bytes": "145552",
+              "sha256": "50bb469dad97e2c3826c4d2bbd9bf46a2731e3550d6a0fee9f8943b144fc28a4"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libjli.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libjli.so",
+              "kind": "file",
+              "bytes": "73304",
+              "sha256": "1479560c1ab4e64925a2c3f992cab7e4f3c02366aaa8b5cb7a0573542ad23743"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libjsig.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libjsig.so",
+              "kind": "file",
+              "bytes": "12808",
+              "sha256": "a093efd012f54fea3fa1de10a0a3788600ab23747c2620771e385a5bd03ab7cd"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libjsound.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libjsound.so",
+              "kind": "file",
+              "bytes": "80224",
+              "sha256": "e0eba20ca4100d277732da9b1ac4f0116f35a12d44b8ef8255524ed72670c79b"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libjsvml.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libjsvml.so",
+              "kind": "file",
+              "bytes": "866496",
+              "sha256": "680030d54e058f08d6217a35e2de937e1dd829491b4b9163be645dccca3307e4"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/liblcms.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/liblcms.so",
+              "kind": "file",
+              "bytes": "607048",
+              "sha256": "d3ffb5267f6e4428225216fe7861a305765f79b07e2c67b4bc78663d9dfb366d"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libmanagement.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libmanagement.so",
+              "kind": "file",
+              "bytes": "29968",
+              "sha256": "a796480d1ca7cee6548fe4c1a3a6fc1d6210495810b09eadc3b4631a2878a401"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libmanagement_agent.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libmanagement_agent.so",
+              "kind": "file",
+              "bytes": "7752",
+              "sha256": "a01ddf633f2d1671c6092b53edff79ead93ce3aaedbdd77deee2f4f04f08df4b"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libmanagement_ext.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libmanagement_ext.so",
+              "kind": "file",
+              "bytes": "33000",
+              "sha256": "c59c068a00769f51ab4681f7c9a78c6c29154248d9d32a064017c62adad70baf"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libmlib_image.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libmlib_image.so",
+              "kind": "file",
+              "bytes": "607208",
+              "sha256": "7a5b5cc6fc99fa9b29da5606470b2b87c5a3caadb64c038deb9bc85c197655fe"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libnet.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libnet.so",
+              "kind": "file",
+              "bytes": "61432",
+              "sha256": "2bd1fdb347652eac9fda090be59c652917c65f4bebea5b195d20bbedf6792c49"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libnio.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libnio.so",
+              "kind": "file",
+              "bytes": "105008",
+              "sha256": "5189252d5c49e716059853ae536a7ca6de2c9abe9bc5eceb0d6ca2c21a0ab7f2"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libprefs.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libprefs.so",
+              "kind": "file",
+              "bytes": "11976",
+              "sha256": "3f1ee2cb51cc30569af85da3c35448893094001aac57b670dafec493768ef276"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/librmi.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/librmi.so",
+              "kind": "file",
+              "bytes": "7480",
+              "sha256": "7ce71cc3103e48df27a55027bd153ff204bc23fa9851f523f363926e2ab58bb5"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libsaproc.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libsaproc.so",
+              "kind": "file",
+              "bytes": "184200",
+              "sha256": "b0f1a9888c1285c0c2f16b8c60c8929628fb53884c4c5effd629630b20bf81e4"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libsctp.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libsctp.so",
+              "kind": "file",
+              "bytes": "27984",
+              "sha256": "a9ff34fc8ec6449acccf65cfd0df3ce3e72591ac91f4c76d0a05f3e61b9a2655"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libsimdsort.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libsimdsort.so",
+              "kind": "file",
+              "bytes": "262736",
+              "sha256": "f80d9af687e6e9343f895bd8383e86228a9d465127fb0525d14ccad76f9b35a1"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libsplashscreen.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libsplashscreen.so",
+              "kind": "file",
+              "bytes": "294664",
+              "sha256": "497c326fa923749000d0ca0fc91ced726f445c236f71644bbc611afa0032dae4"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libsyslookup.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libsyslookup.so",
+              "kind": "file",
+              "bytes": "7464",
+              "sha256": "dcc56679fa178b37737a3bd5d0a794836b890066192c70a5450e27c1859c18c7"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libverify.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libverify.so",
+              "kind": "file",
+              "bytes": "67920",
+              "sha256": "17fc359338125a6a7c412dbdb79157ba5b3f1b07e33e4af934d8e92b780470f1"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libzip.so",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/libzip.so",
+              "kind": "file",
+              "bytes": "40992",
+              "sha256": "4593b61f8b73076607dcd26bdd19facc33eb8d79adca340c8adba818afade58b"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/modules",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/modules",
+              "kind": "file",
+              "bytes": "145975302",
+              "sha256": "37ac40b8e5486e548009fb58f8700f3cc44816d4e29df977dae92532efa95582"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/psfont.properties.ja",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/psfont.properties.ja",
+              "kind": "file",
+              "bytes": "3793",
+              "sha256": "5a4bd51b969bf187ff86d94f4a71fdfbfa602762975fa3c73d264b4575f7c78f"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/psfontj2d.properties",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/psfontj2d.properties",
+              "kind": "file",
+              "bytes": "11402",
+              "sha256": "cfb2f55fc4a22368567273c38f1afe3fc627ad56710a1d922ada68015710e53f"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/security",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/security",
+              "kind": "directory",
+              "entries": [
+                {
+                  "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/security/blocked.certs",
+                  "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/security/blocked.certs",
+                  "kind": "file",
+                  "bytes": "5608",
+                  "sha256": "2596bb6dda83c66d96c5a252d7b2ae1f24cc1ae3f1890223b4f3591a8d52bf10"
+                },
+                {
+                  "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/security/cacerts",
+                  "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/security/cacerts",
+                  "kind": "file",
+                  "bytes": "137819",
+                  "sha256": "a6547afdb9a41202e64ede4cf80e5199b19baa29723f29ff943a9781bd07a913"
+                },
+                {
+                  "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/security/public_suffix_list.dat",
+                  "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/security/public_suffix_list.dat",
+                  "kind": "file",
+                  "bytes": "227396",
+                  "sha256": "16b42002aa6f83a7763c4cdbd399ecf738460377d447e362884495545afd60a3"
+                }
+              ]
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/server",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/server",
+              "kind": "directory",
+              "entries": [
+                {
+                  "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/server/classes.jsa",
+                  "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/server/classes.jsa",
+                  "kind": "file",
+                  "bytes": "15626240",
+                  "sha256": "90f3b86107b08e6c89797ade97d979f381b0325441c10ab2df70530928d94cff"
+                },
+                {
+                  "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/server/classes_coh.jsa",
+                  "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/server/classes_coh.jsa",
+                  "kind": "file",
+                  "bytes": "16334848",
+                  "sha256": "0ab990b4c665b5af51c9bf55264fd41613ad13a33ee483439856fe7cadb27d42"
+                },
+                {
+                  "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/server/classes_nocoops.jsa",
+                  "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/server/classes_nocoops.jsa",
+                  "kind": "file",
+                  "bytes": "16019456",
+                  "sha256": "393af47a0c2c530d1cd679f76b6576b1d39bf7f0526dcc6696cfa008fd6da689"
+                },
+                {
+                  "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/server/classes_nocoops_coh.jsa",
+                  "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/server/classes_nocoops_coh.jsa",
+                  "kind": "file",
+                  "bytes": "16662528",
+                  "sha256": "68fbf57e1f81779c1cd84974e275f6144e6d8ce20f393b65a7f6422078d82619"
+                },
+                {
+                  "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/server/libjsig.so",
+                  "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/server/libjsig.so",
+                  "kind": "file",
+                  "bytes": "12808",
+                  "sha256": "a093efd012f54fea3fa1de10a0a3788600ab23747c2620771e385a5bd03ab7cd"
+                },
+                {
+                  "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/server/libjvm.so",
+                  "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/server/libjvm.so",
+                  "kind": "file",
+                  "bytes": "29131712",
+                  "sha256": "c8e7d14b21c34b10e5e393d4923f85d412c05e05ef80aaf1cf68a902411c6a3c"
+                }
+              ]
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/src.zip",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/src.zip",
+              "kind": "file",
+              "bytes": "53068689",
+              "sha256": "825390eab9cb159af146af8615081fa7e931f217c58f6ca218216fccaa08f800"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/tzdb.dat",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib/tzdb.dat",
+              "kind": "file",
+              "bytes": "103876",
+              "sha256": "a02e3a23d67255782b11ab81070902235ab564080f0f65ffe2a989cdaa86fe89"
+            }
+          ]
+        },
+        {
+          "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf",
+          "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf",
+          "kind": "directory",
+          "entries": [
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/jaxp-strict.properties.template",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/jaxp-strict.properties.template",
+              "kind": "file",
+              "bytes": "4937",
+              "sha256": "3cc9b87633769414b22c24c97ecded8a15df630fe5ab12abca2398d88e31b32b"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/jaxp.properties",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/jaxp.properties",
+              "kind": "file",
+              "bytes": "8222",
+              "sha256": "d4f45052a100e5aef02b6638a3b9c69b2bdd46155ceb58a52671e5d594c30100"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/logging.properties",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/logging.properties",
+              "kind": "file",
+              "bytes": "2740",
+              "sha256": "8590633e1e8a7d88ffe74cc04189c5c61b1ed4703180cbc851dcd5575efcce74"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/management",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/management",
+              "kind": "directory",
+              "entries": [
+                {
+                  "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/management/jmxremote.access",
+                  "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/management/jmxremote.access",
+                  "kind": "file",
+                  "bytes": "3997",
+                  "sha256": "0c25d26ee212ca1e8c33f67c3c460d43fe849c3a1d23dbe341148517602b280c"
+                },
+                {
+                  "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/management/jmxremote.password.template",
+                  "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/management/jmxremote.password.template",
+                  "kind": "file",
+                  "bytes": "5690",
+                  "sha256": "0273b6a6b9e20e6ce54c5aee70164028e0395063b2b7d39060a40b6495543dbf"
+                },
+                {
+                  "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/management/management.properties",
+                  "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/management/management.properties",
+                  "kind": "file",
+                  "bytes": "15015",
+                  "sha256": "75e60327531d34d1ce5eb507db52711a1d926b9c77d14d6b3a392d747105488d"
+                }
+              ]
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/net.properties",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/net.properties",
+              "kind": "file",
+              "bytes": "7341",
+              "sha256": "f0093906820c30e079cbf79bd744d761aaf32ae917598c7ce71fac7eae16f86d"
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/sdp",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/sdp",
+              "kind": "directory",
+              "entries": [
+                {
+                  "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/sdp/sdp.conf.template",
+                  "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/sdp/sdp.conf.template",
+                  "kind": "file",
+                  "bytes": "1455",
+                  "sha256": "e9441e51f0d29e25313d33a9005640f11ad93c27f01bc46a34bf02f2a98ffd6b"
+                }
+              ]
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/security",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/security",
+              "kind": "directory",
+              "entries": [
+                {
+                  "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/security/java.security",
+                  "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/security/java.security",
+                  "kind": "file",
+                  "bytes": "73793",
+                  "sha256": "d8583f3389218221f85f4ef2fd440ccb17aa44f0b3f189d08bbba8bf31983cfd"
+                },
+                {
+                  "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/security/policy",
+                  "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/security/policy",
+                  "kind": "directory",
+                  "entries": [
+                    {
+                      "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/security/policy/README.txt",
+                      "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/security/policy/README.txt",
+                      "kind": "file",
+                      "bytes": "2390",
+                      "sha256": "6da0747334b0fea7592fd92614b2bbc8b126535e129b1fee483774d914e98eb5"
+                    },
+                    {
+                      "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/security/policy/limited",
+                      "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/security/policy/limited",
+                      "kind": "directory",
+                      "entries": [
+                        {
+                          "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/security/policy/limited/default_US_export.policy",
+                          "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/security/policy/limited/default_US_export.policy",
+                          "kind": "file",
+                          "bytes": "146",
+                          "sha256": "758b930a526fc670ab7537f8c26321527050a31f5f42149a2dda623c56a0a1a9"
+                        },
+                        {
+                          "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/security/policy/limited/default_local.policy",
+                          "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/security/policy/limited/default_local.policy",
+                          "kind": "file",
+                          "bytes": "647",
+                          "sha256": "2b2627548e61316150d47ffc3e6cad465ca05b3cccd4785eb7d21aa7baa0f441"
+                        },
+                        {
+                          "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/security/policy/limited/exempt_local.policy",
+                          "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/security/policy/limited/exempt_local.policy",
+                          "kind": "file",
+                          "bytes": "566",
+                          "sha256": "8c3d7648abcd95a272ce12db870082937f4d7f6878d730d83cb7fbb31eb8b2c9"
+                        }
+                      ]
+                    },
+                    {
+                      "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/security/policy/unlimited",
+                      "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/security/policy/unlimited",
+                      "kind": "directory",
+                      "entries": [
+                        {
+                          "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/security/policy/unlimited/default_US_export.policy",
+                          "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/security/policy/unlimited/default_US_export.policy",
+                          "kind": "file",
+                          "bytes": "146",
+                          "sha256": "758b930a526fc670ab7537f8c26321527050a31f5f42149a2dda623c56a0a1a9"
+                        },
+                        {
+                          "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/security/policy/unlimited/default_local.policy",
+                          "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/security/policy/unlimited/default_local.policy",
+                          "kind": "file",
+                          "bytes": "193",
+                          "sha256": "8d8a318e6d90dfd7e26612d2b6385aa704f686ca6134c551f8928418d92b851a"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "path": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/sound.properties",
+              "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/conf/sound.properties",
+              "kind": "file",
+              "bytes": "1210",
+              "sha256": "299c2360b6155eb28990ec49cd21753f97e43442fe8fab03e04f3e213df43a66"
+            }
+          ]
+        },
+        {
+          "path": "/home/codespace/java/current/bin/jdeps",
+          "resolved": "/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/jdeps",
+          "kind": "file",
+          "bytes": "12384",
+          "sha256": "896761dfaa774703d49e9276e8d4bb79dbc9f6a97b309bac77c864a7c59879ef"
+        }
+      ],
+      "sliceRoots": [
+        {
+          "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/game/build/libs/game.jar",
+          "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/game/build/libs/game.jar",
+          "kind": "file",
+          "bytes": "36629243",
+          "sha256": "cdd1a5514bbda289d3b35d1ee892977f45fe0d4f42ce5d251bd179781ce3d494"
+        },
+        {
+          "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/target_teavm_wasm_gc_server/build/libs/target_teavm_wasm_gc_server.jar",
+          "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/target_teavm_wasm_gc_server/build/libs/target_teavm_wasm_gc_server.jar",
+          "kind": "file",
+          "bytes": "1768",
+          "sha256": "4aae4f49298d47de2b824e3592124736e77073ae5d7060b393ff945e2b9c6464"
+        },
+        {
+          "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/platform/build/libs/platform.jar",
+          "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/platform/build/libs/platform.jar",
+          "kind": "file",
+          "bytes": "243996",
+          "sha256": "ba9b6108210fd5f31c3a3ae0e21f6aaafb1ab7af9eb781db8ac7745ca1c8f7a2"
+        },
+        {
+          "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/platform-teavm/build/libs/platform-teavm.jar",
+          "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/platform-teavm/build/libs/platform-teavm.jar",
+          "kind": "file",
+          "bytes": "697055",
+          "sha256": "7aea7b6de8f14ff9eda963c581221967f35d3dc7a0b6ab09b76faac2ffa70328"
+        },
+        {
+          "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/teavm-compat/build/libs/teavm-compat.jar",
+          "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/teavm-compat/build/libs/teavm-compat.jar",
+          "kind": "file",
+          "bytes": "380781",
+          "sha256": "25c57ed07931e1c6a61d20a1af9b873661bb8e3a33b7758886c57536e41a630a"
+        },
+        {
+          "path": "/home/codespace/.gradle/caches/modules-2/files-2.1/it.unimi.dsi/fastutil/8.5.18/a6cff377eecc19c2037bf31568a6d7106b50ba1f/fastutil-8.5.18.jar",
+          "resolved": "/home/codespace/.gradle/caches/modules-2/files-2.1/it.unimi.dsi/fastutil/8.5.18/a6cff377eecc19c2037bf31568a6d7106b50ba1f/fastutil-8.5.18.jar",
+          "kind": "file",
+          "bytes": "23965563",
+          "sha256": "9094ae67d01d0ad246f886f11ad557fc2e79c72cbf3feed83e1512a8ae90a74a"
+        }
+      ],
+      "source": [
+        {
+          "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/wasm-toolchain/link-server-standalone.js",
+          "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/wasm-toolchain/link-server-standalone.js",
+          "kind": "file",
+          "bytes": "12557",
+          "sha256": "c15db131da40f440d4f34aa9b24832e28a13df1aca87fe9ca6e20fc3c8e65b98"
+        },
+        {
+          "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/wasm-toolchain/generated/server-full-program.classpath",
+          "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/wasm-toolchain/generated/server-full-program.classpath",
+          "kind": "file",
+          "bytes": "8458",
+          "sha256": "0c9fc9bbd0875b6b4f9fdbd1eb8f5a0a3c65f4ccc04b4d2d49a08028b82c4149"
+        },
+        {
+          "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/wasm-toolchain/standalone-link-cache.js",
+          "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/wasm-toolchain/standalone-link-cache.js",
+          "kind": "file",
+          "bytes": "10921",
+          "sha256": "b566c09db502a100b41832d9c68feca1be91b8d5a4c4cd01c8f47cc35e050a2c"
+        },
+        {
+          "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/wasm-toolchain/standalone-classpaths.js",
+          "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/wasm-toolchain/standalone-classpaths.js",
+          "kind": "file",
+          "bytes": "1249",
+          "sha256": "57d7581a032a15bb2b140da731d02df32faf7d9793a0199ab41bf8d6c8aaf281"
+        },
+        {
+          "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/wasm-toolchain/build-server-fastutil-slice.js",
+          "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/wasm-toolchain/build-server-fastutil-slice.js",
+          "kind": "file",
+          "bytes": "7440",
+          "sha256": "98407977046212097398e5d9c81e99615a740782cf1ccc6d87e0734820948ab1"
+        }
+      ]
+    }
+  },
+  "outputs": [
+    {
+      "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/wasm-toolchain/generated/fastutil-server-slice.jar",
+      "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/wasm-toolchain/generated/fastutil-server-slice.jar",
+      "kind": "file",
+      "bytes": "5123508",
+      "sha256": "556caf760c927b373baeff7af6a1dadecc8ccd7d778a93c505ece036a0023c0e"
+    },
+    {
+      "path": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/wasm-toolchain/generated/game-server-slice.jar",
+      "resolved": "/workspaces/incari-x-Eaglercraft-U2/Eaglercraft-26.2-u2-modded-main/wasm-toolchain/generated/game-server-slice.jar",
+      "kind": "file",
+      "bytes": "31262750",
+      "sha256": "eafab1240b916de3fd6286b54e46b4d5960bdb33ef60e53263e1f19f8c1250da"
+    }
+  ]
+}
