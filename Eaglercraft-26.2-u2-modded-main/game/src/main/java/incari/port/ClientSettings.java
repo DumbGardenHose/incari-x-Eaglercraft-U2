@@ -67,21 +67,29 @@ public final class ClientSettings {
         } catch (RuntimeException | java.io.IOException ignored) { }
     }
     private static byte[] snapshot() throws java.io.IOException {
-        Properties p = new Properties();
-        for (Toggle t : TOGGLES) p.setProperty(t.name(), Boolean.toString(flags[t.ordinal()]));
-        for (int i=0;i<layoutX.length;i++) {
-            p.setProperty("x"+i,Integer.toString(layoutX[i]));
-            p.setProperty("y"+i,Integer.toString(layoutY[i]));
+        StringBuilder out = new StringBuilder();
+
+        for (Toggle t : TOGGLES) {
+            out.append(t.name()).append('=')
+               .append(flags[t.ordinal()]).append((char) 10);
         }
-        p.setProperty("face", face.name());
-        p.setProperty("crosshair", crosshair.name());
+
+        for (int i = 0; i < layoutX.length; i++) {
+            out.append("x").append(i).append('=').append(layoutX[i]).append((char) 10);
+            out.append("y").append(i).append('=').append(layoutY[i]).append((char) 10);
+        }
+
+        out.append("face=").append(face.name()).append((char) 10);
+        out.append("crosshair=").append(crosshair.name()).append((char) 10);
+
         int index = 0;
-        for (int i=0;i<COLORS.length;i++) if (COLORS[i]==color) index=i;
-        p.setProperty("color",Integer.toString(index));
-        p.setProperty("size",Integer.toString(size));
-        StringWriter w=new StringWriter();
-        p.store(w,null);
-        return w.toString().getBytes(StandardCharsets.UTF_8);
+        for (int i = 0; i < COLORS.length; i++) {
+            if (COLORS[i] == color) index = i;
+        }
+
+        out.append("color=").append(index).append((char) 10);
+        out.append("size=").append(size).append((char) 10);
+        return out.toString().getBytes(StandardCharsets.UTF_8);
     }
     private static void save() {
         try { EagRuntime.setStorage("incari.port.preferences",snapshot()); }
